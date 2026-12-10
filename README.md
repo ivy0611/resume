@@ -16,7 +16,7 @@
 ## 🚀 Projects｜作品與成果
 
 ### Project 1
-(project/1019 (3).ipynb)
+[我的作品](projects/0921.ipynb)
 
 ### Project 2
 
